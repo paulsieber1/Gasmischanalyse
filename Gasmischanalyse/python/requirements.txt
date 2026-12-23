@@ -1,0 +1,9 @@
+# Abhängigkeiten für Datenerfassung (Python-Logger) und Offline-KI-Auswertung
+# Bachelorarbeit: KI-gestützte elektronische Nase (e-Nose) zur Gasmischanalyse
+# Empfohlene Python-Version: >= 3.10
+
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+pyserial>=3.5

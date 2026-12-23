@@ -1,0 +1,10 @@
+[2026-12-17 16:29:10] Starte 48h-Burn-in-Logger auf COM3 (115200 Baud)
+[2026-12-17 16:29:10] CSV-Datei : logs\mq_burnin_48h_20261217_162910.csv
+[2026-12-17 16:29:10] Event-Log : logs\mq_burnin_48h_20261217_162910.log
+[2026-12-17 16:29:10] Verbunden mit COM3
+[2026-12-17 16:29:11] Erster Messwert empfangen (esp_sec=0). Geplantes 48h-Ende: 19.12.2026 16:29:11
+[2026-12-19 00:26:45] === Burn-in Logging beendet ===
+[2026-12-19 00:26:45] Laufzeit: 31.96 h | Zeilen: 115054 | Skipped: 0 | Reconnects: 0 | ESP-Resets: 0 | Ausgelassene Sek.: 0 | vh-Warnungen: 0
+[2026-12-19 00:26:45] vh (5V)   Min/Max: 2441 .. 2545 mV
+[2026-12-19 00:26:45] vh (1.5V) Min/Max: 695 .. 771 mV
+[2026-12-19 00:26:45] Sensoren  Min/Max: MQ2: 78..109 mV | MQ3: 83..205 mV | MQ135: 78..109 mV | MQ138: 407..538 mV | MQ9: 78..103 mV
