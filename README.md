@@ -31,7 +31,7 @@ Gasmischanalyse/
     └── docs/
         ├── schaltplan/        # Vollständiger Schaltplan (Abb. 3.2) in hoher Auflösung
         ├── realaufbau/        # Fotos von Messkammer, Deckel, Sternverteilung & Elektronik
-        └── abbildungen_kap5/  # Auswertegrafiken aus Kapitel 5 (Abb. 5.1–5.6, 300 dpi)
+        └── abbildungen/  # Auswertegrafiken aus Kapitel 1 bis 5 (Abb. 1.1–5.6, 300 dpi)
 ```
 
 ## Zentrale Ergebnisse (5-fache `StratifiedGroupKFold` nach `run_id`, Set C, $n = 70$ Zyklen)
